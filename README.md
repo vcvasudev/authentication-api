@@ -1,1 +1,1 @@
-# authetication-api
+# authentication-api
